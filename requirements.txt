@@ -1,0 +1,28 @@
+# Backend Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.1
+python-dotenv==1.0.0
+redis==5.0.1
+scikit-learn==1.4.1.post1
+tensorflow==2.15.0
+torch==2.3.0
+numpy==1.26.2
+pandas==2.2.1
+scipy==1.13.0
+matplotlib==3.8.3
+seaborn==0.13.2
+plotly==5.18.0
+opencv-python>=4.5.0
+modbus-tk>=1.0.0
+asyncua>=0.98.0
+celery==5.4.0
+prometheus-client==0.19.0
+python-socketio==5.9.0
+shap==0.42.1
+
+# Frontend Dependencies (package.json will handle these)

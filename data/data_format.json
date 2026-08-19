@@ -1,0 +1,22 @@
+{
+  "description": "Sample industrial sensor data for predictive maintenance",
+  "fields": {
+    "timestamp": "ISO 8601 timestamp",
+    "equipment_id": "Integer ID of the equipment",
+    "temperature": "Temperature in Celsius",
+    "vibration": "Vibration in mm/s",
+    "pressure": "Pressure in bar",
+    "current": "Electrical current in Amps",
+    "voltage": "Voltage in Volts"
+  },
+  "sample_size": 1000,
+  "time_range_days": 7,
+  "equipment_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "anomaly_rate": 0.05
+}
